@@ -14,6 +14,12 @@
 #### Free tools ([all tools](https://novixforge.com/tools), no sign-up)
 
 - [Website X-Ray](https://novixforge.com/tools/website-x-ray): how Google and AI tools see your website (speed, SEO basics, AI-readiness)
+- [AI Visibility Checker](https://novixforge.com/tools/ai-visibility-checker): does AI recommend your business?
+- [Schema Markup Generator](https://novixforge.com/tools/schema-markup-generator): make and test JSON-LD
+- [llms.txt Generator](https://novixforge.com/tools/llms-txt-generator): llms.txt and robots.txt rules for AI crawlers
+- [SERP Preview](https://novixforge.com/tools/serp-preview): see your title and description as Google shows them
+- [Broken Link Checker](https://novixforge.com/tools/broken-link-checker): find 404 pages and dead links
+- [WhatsApp Link Generator](https://novixforge.com/tools/whatsapp-link-generator): chat link with a QR code
 
 #### Our work
 
@@ -27,4 +33,4 @@ Next.js, React, TypeScript, Cloudflare Workers, Electron, SQLite, WordPress, Sho
 
 #### Talk to us
 
-Free 30-minute call: [novixforge.com/book](https://novixforge.com/book) · Email: contact@novixforge.com · [LinkedIn](https://www.linkedin.com/in/ahsannovixforge/) · [Journal](https://novixforge.com/blog)
+Free 30-minute call: [novixforge.com/book](https://novixforge.com/book) · Email: contact@novixforge.com · [LinkedIn](https://www.linkedin.com/company/novix-forge/) · [Journal](https://novixforge.com/blog)
